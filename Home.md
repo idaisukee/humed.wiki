@@ -1,1 +1,1 @@
-Welcome to the humed wiki!
+北海道大學醫學部醫學科制度・事物記述
